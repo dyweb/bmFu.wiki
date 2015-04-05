@@ -1,9 +1,9 @@
 Welcome to the bmFu wiki!
 
-How to use 
+## How to use 
 
-add `"dyweb/bm-fu":"latest"` to you `composer.json` dependencies.
+Add `"dyweb/bm-fu":"latest"` to your `composer.json` dependencies.
 
-Update 
+## Update 
 
-run `composer update dyweb/bm-fu`, this will only update this lib, instead of updating everything.
+Run `composer update dyweb/bm-fu`, this will only update this lib, instead of updating everything.
